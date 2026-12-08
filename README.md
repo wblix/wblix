@@ -64,5 +64,13 @@ var wblix = new Developer
   <img src="https://streak-stats.demolab.com?user=wblix&theme=github-dark-blue&hide_border=true&background=0D1117&ring=53B14F&fire=53B14F&currStreakLabel=53B14F&sideLabels=FFFFFF&dates=8B949E" />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wblix/wblix/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wblix/wblix/output/github-snake.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/wblix/wblix/output/github-snake-dark.svg" />
+  </picture>
+</p>
+
 <!-- Footer -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:53b14f,50:1db954,100:0d1117&height=120&section=footer" />
