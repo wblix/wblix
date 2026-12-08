@@ -42,38 +42,26 @@ var wblix = new Developer
 ### 🚀 Featured project
 
 <p align="center">
-  <a href="https://github.com/wblix/drift-releases">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=wblix&repo=drift-releases&theme=github_dark&hide_border=true&title_color=53b14f&icon_color=53b14f&bg_color=0d1117" />
-  </a>
-</p>
-
-<p align="center">
   <b>Drift</b>: free media app for Windows, Linux, Android & Android TV.
-  <br/>
+  <br/><br/>
+  <a href="https://github.com/wblix/drift-releases"><img src="https://img.shields.io/github/stars/wblix/drift-releases?style=for-the-badge&color=53b14f&logo=github" /></a>
+  <a href="https://github.com/wblix/drift-releases/releases"><img src="https://img.shields.io/github/v/release/wblix/drift-releases?style=for-the-badge&color=0d1117&labelColor=53b14f" /></a>
   <a href="https://wblix.github.io/drift-releases/"><img src="https://img.shields.io/badge/Download-Drift-53b14f?style=for-the-badge&logo=rocket&logoColor=white" /></a>
 </p>
 
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=wblix&show_icons=true&count_private=true&include_all_commits=true&theme=github_dark&hide_border=true&title_color=53b14f&icon_color=53b14f&bg_color=0d1117" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wblix&layout=compact&theme=github_dark&hide_border=true&title_color=53b14f&bg_color=0d1117&langs_count=8" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=wblix&theme=github_dark" />
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wblix&theme=github_dark" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=wblix&theme=github_dark" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=wblix&theme=github-dark-blue&hide_border=true&background=0D1117&ring=53B14F&fire=53B14F&currStreakLabel=53B14F&sideLabels=FFFFFF&dates=8B949E" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=wblix&bg_color=0d1117&color=ffffff&line=53b14f&point=1db954&area=true&area_color=53b14f&hide_border=true" />
-</p>
-
-### 🎧 Now playing
-
-<p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=vfek9pmlbbx3j0fz5jfo54hh6&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&bar_color=53b14f&bar_color_cover=false" />
-  </a>
 </p>
 
 <!-- Footer -->
